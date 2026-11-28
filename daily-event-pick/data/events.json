@@ -5,7 +5,7 @@
     "tagline": "오늘 마감 임박 경품 이벤트",
     "instagram": "https://www.instagram.com/daily.event.pick/",
     "disclaimer": "경품·마감은 기관 공지 기준이며 변동될 수 있습니다.",
-    "updated_at": "2026-11-28T07:44:00+09:00"
+    "updated_at": "2026-11-29T06:50:00+09:00"
   },
   "days": [
     {
@@ -1192,7 +1192,7 @@
     },
     {
       "date": "2026-11-28",
-      "label": "오늘",
+      "label": "11월 28일",
       "headline": "11월 28일 추가된 경품",
       "sub": "8건 · 마감 빠른 순",
       "events": [
@@ -1269,6 +1269,59 @@
           "winners": "",
           "deadline": "2026-12-07",
           "url": "https://form.naver.com/response/LKPj13cdjyv"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "label": "오늘",
+      "headline": "오늘 추가된 경품",
+      "sub": "5건 · 마감 빠른 순",
+      "events": [
+        {
+          "org": "개인정보보호위원회·한국인터넷진흥원",
+          "title": "개인정보 보호 유형 테스트",
+          "prize": "커피 교환권",
+          "winners": "1,000명 추첨",
+          "deadline": "2026-11-30",
+          "url": "https://smore.im/quiz/BGAAfLnyPx",
+          "id": "ev-d7a19a9299"
+        },
+        {
+          "org": "KB손해보험",
+          "title": "KB스타뱅크 매일걷기 퀴즈 이벤트",
+          "prize": "메가MGC커피 아이스 아메리카노",
+          "winners": "500명 추첨",
+          "deadline": "2026-11-30",
+          "url": "https://m.kbinsure.co.kr:8547/dctapp/main.html#/kbbank_walk_event",
+          "id": "ev-d8a44d5a36"
+        },
+        {
+          "org": "금산군",
+          "title": "2026 금산군 공식 SNS 만족도 조사",
+          "prize": "인삼 캘린더",
+          "winners": "200명 추첨",
+          "deadline": "2026-12-04",
+          "url": "https://form.naver.com/response/1sj76eYNSTI",
+          "id": "ev-ce37dc90f3"
+        },
+        {
+          "org": "통일부 북한정보포털",
+          "title": "2026년 북한정보포털 설문조사",
+          "prize": "모바일 상품권",
+          "winners": "300명 추첨",
+          "deadline": "2026-12-04",
+          "url": "https://nkinfo.unikorea.go.kr/nkp/main/portalMain.do",
+          "id": "ev-4c3f5991bd"
+        },
+        {
+          "org": "한국에너지정보문화재단",
+          "title": "2026 웹사이트·에너지뉴스클리핑(E2U) 홍보캠페인 이벤트",
+          "prize": "맥북 네오·에어팟 프로3·올리브영 3만원·메가커피",
+          "winners": "313명 추첨",
+          "deadline": "2026-12-17",
+          "url": "https://forms.gle/H2HsF2KXPA2Kn7Z8A",
+          "id": "ev-b1545edab5"
         }
       ]
     }
