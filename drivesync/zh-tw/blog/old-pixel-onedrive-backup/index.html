@@ -61,7 +61,7 @@
 <h2>方法二：直接在 Pixel 上用 DriveSync 搬</h2>
 <p><a href="https://play.google.com/store/apps/details?id=com.epcompany.drivesync&hl=zh-TW&referrer=utm_source%3Dsite%26utm_medium%3Dblog%26utm_campaign%3Dzh-tw-old-pixel-onedrive-backup" rel="noopener">DriveSync</a> 是我們為了這個流程做的 Android App，裝在那支 Pixel 上就能直接搬，不用經過電腦。它是獨立開發的 App，和 Microsoft、Google 沒有關聯。</p>
 <ul><li>相片和影片預設直接存到 <code>DCIM/Camera</code>，不用選資料夾（這個預設需要 Android 10 以上；App 本身支援 Android 8 以上）。</li><li>每個檔案先複製到手機，用大小和雜湊值驗證，確認無誤才刪除 OneDrive 上的原始檔。檔案一個位元組都不會變。</li><li>可以一次搬全部（只搬圖片、圖片加影片，或所有檔案），也可以自己挑檔案和資料夾。</li><li>關掉螢幕也會繼續搬，畫面上看得到速度和剩餘時間；失敗的項目可以重試，移動記錄查得到每個檔案的狀態。</li><li>檔案直接在手機和 Microsoft 之間傳輸，沒有 DriveSync 的伺服器，也不用另外註冊帳號，登入走的是 Microsoft 官方登入頁面。目前確認可用的是個人 Microsoft 帳戶的 OneDrive。</li></ul>
-<figure><img src="../../../img/en/04-confirm.webp" width="360" height="640" loading="lazy" alt="開始搬之前的確認畫面：檔案數量、手機剩餘空間，以及資源回收筒的提醒（英文介面截圖）"><figcaption>開始搬之前的確認畫面：檔案數量、手機剩餘空間，以及資源回收筒的提醒（英文介面截圖）</figcaption></figure>
+<figure><img src="../../../img/zh-Hant/04-confirm.webp" width="360" height="640" loading="lazy" alt="開始搬之前的確認畫面：檔案數量、手機剩餘空間，以及資源回收筒的提醒（英文介面截圖）"><figcaption>開始搬之前的確認畫面：檔案數量、手機剩餘空間，以及資源回收筒的提醒（英文介面截圖）</figcaption></figure>
 <p>限制也先講清楚：</p>
 <ul><li><strong>免費版單一檔案上限是 100 MB</strong>，同時搬 3 個檔案，有廣告。超過 100 MB 的多半是比較長的影片，這些要用進階版（一次付費、不是訂閱，單一檔案上限 4 GB，同時 10 個檔案，無廣告），或是改用電腦處理。</li><li>DriveSync 搬到手機的是原檔，但 Pixel 2 到 5 備份上雲端的仍然是壓縮畫質，這一點 App 改變不了。</li><li>App 在 2026 年 11 月 23 日才上架，還沒有累積使用者評價。想先看看再決定的話，登入之前可以用範例檔案把整個 App 操作一遍。</li></ul>
 <h2>最後一步：清空 OneDrive 資源回收筒</h2>
