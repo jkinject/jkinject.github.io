@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OneDriveの写真をGoogle フォトに移行する4つの方法を比較｜パソコン経由・公式アプリ・同期アプリ・DriveSync | DriveSync</title>
+<meta name="description" content="OneDriveの写真をGoogle フォトへ移行する方法を、必要なもの、一括ダウンロードの上限、元ファイルの消し方で比べました。手順はMicrosoftとGoogleの日本語ヘルプで確認した内容です。">
+<link rel="canonical" href="https://jkinject.github.io/drivesync/ja/blog/onedrive-to-google-photos-transfer-methods/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DriveSync">
+<meta property="og:title" content="OneDriveの写真をGoogle フォトに移行する4つの方法を比較｜パソコン経由・公式アプリ・同期アプリ・DriveSync | DriveSync">
+<meta property="og:description" content="OneDriveの写真をGoogle フォトへ移行する方法を、必要なもの、一括ダウンロードの上限、元ファイルの消し方で比べました。手順はMicrosoftとGoogleの日本語ヘルプで確認した内容です。">
+<meta property="og:url" content="https://jkinject.github.io/drivesync/ja/blog/onedrive-to-google-photos-transfer-methods/">
+<meta property="og:image" content="https://jkinject.github.io/drivesync/img/og.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2257D6">
+<link rel="icon" href="../../../img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../img/icon-180.png">
+<link rel="stylesheet" href="../../../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "OneDriveの写真をGoogle フォトに移行する4つの方法を比較｜パソコン経由・公式アプリ・同期アプリ・DriveSync", "description": "OneDriveの写真をGoogle フォトへ移行する方法を、必要なもの、一括ダウンロードの上限、元ファイルの消し方で比べました。手順はMicrosoftとGoogleの日本語ヘルプで確認した内容です。", "datePublished": "2026-11-30", "inLanguage": "ja", "mainEntityOfPage": "https://jkinject.github.io/drivesync/ja/blog/onedrive-to-google-photos-transfer-methods/", "image": "https://jkinject.github.io/drivesync/img/og.png", "author": {"@type": "Organization", "name": "DriveSync", "url": "https://jkinject.github.io/drivesync/ja/"}, "publisher": {"@type": "Organization", "name": "DriveSync", "logo": {"@type": "ImageObject", "url": "https://jkinject.github.io/drivesync/img/icon-512.png"}}}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="../../../ja/"><img src="../../../img/icon-64.png" width="32" height="32" alt="">DriveSync</a>
+    <div class="nav"><a class="navlink" href="../../../ja/blog/">ガイド</a></div>
+  </div>
+</header>
+<main>
+<article class="wrap post">
+  <p class="crumb"><a href="../">ガイド</a></p>
+  <h1>OneDriveの写真をGoogle フォトに移行する4つの方法を比較｜パソコン経由・公式アプリ・同期アプリ・DriveSync</h1>
+  <p class="byline">DriveSync開発チーム · <time datetime="2026-11-30">2026-11-30</time></p>
+  <p>OneDriveにたまった写真を、Google フォトにまとめて移したい。調べると方法がいくつも出てきて、どれが自分に合うのか分かりにくい。その整理のための記事です。</p>
+<p>書いているのは、OneDriveの写真をスマートフォンへ移すAndroidアプリ「DriveSync」の開発チームです。自分たちのアプリも4つのうちの1つとして並べますが、ほかの方法で足りる場合はそう書きます。手順と上限は、MicrosoftとGoogleの日本語ヘルプで確認した内容です（2026年11月30日）。</p>
+<p>先に結論です。</p>
+<ul><li>数十枚なら、<strong>OneDriveの公式アプリの [保存]</strong> で足ります。</li><li>パソコンがあって、手作業が苦にならないなら<strong>パソコン経由</strong>。追加のアプリは要りません。</li><li>決まった時間に自動で動かしたいなら<strong>同期アプリ</strong>。</li><li>枚数が多く、OneDriveの元ファイルを確かめながら消していきたいなら<strong>DriveSync</strong>。</li></ul>
+<h2>どの方法にも共通する流れ</h2>
+<p>この記事で扱うのは、どれも次の流れです。</p>
+<ol><li>OneDriveの写真を、スマートフォン（またはパソコン）にダウンロードする</li><li>Google フォトにバックアップする</li><li>バックアップが終わったのを確かめてから、OneDriveの元ファイルを消す</li><li>OneDriveのごみ箱を空にする</li></ol>
+<p>違うのは、1と3を誰がやるかです。2と4はどの方法でも同じなので、最後にまとめました。</p>
+<p>スマートフォンに保存するときは、保存先を <code>DCIM/Camera</code> にしておくと楽です。カメラの写真が入るフォルダなので、Google フォトのバックアップがオンならそのまま対象になります。ほかのフォルダに入れた場合は、Google フォト アプリのプロフィール写真から [フォトの設定] → [バックアップ] → [デバイスのフォルダをバックアップ] を開き、そのフォルダをオンにします（Googleのヘルプ：<a href="https://support.google.com/photos/answer/6193313?hl=ja&amp;co=GENIE.Platform%3DAndroid" rel="noopener">写真や動画をバックアップする</a>）。</p>
+<h2>4つの方法を並べると</h2>
+<div class="tablewrap"><table><thead><tr><th>方法</th><th>必要なもの</th><th>一度に扱える量</th><th>OneDriveの元ファイル</th></tr></thead><tbody><tr><td>パソコン経由</td><td>パソコン、USBケーブル、パソコンの空き容量</td><td>複数選ぶと.zipになる。zip 1つあたり10GB、全体で20GB、ファイル1万個まで</td><td>自分で削除する</td></tr><tr><td>OneDrive公式アプリの [保存]</td><td>OneDriveアプリ</td><td>ファイルを複数選んで保存できる</td><td>自分で削除する</td></tr><tr><td>同期アプリ</td><td>同期アプリとその設定</td><td>アプリによる</td><td>アプリと設定による</td></tr><tr><td>DriveSync</td><td>DriveSync</td><td>全体をまとめて、またはファイルやフォルダを選んで</td><td>検証できた分だけアプリが削除する</td></tr></tbody></table></div>
+<h2>方法1：パソコンを経由する</h2>
+<p>ブラウザーでOneDriveを開き、写真やフォルダーを選んで上部の [ダウンロード] を選びます。複数のファイルやフォルダーを選んだ場合は、まとめて1つの.zipファイルとしてダウンロードされます（Microsoftのヘルプ：<a href="https://support.microsoft.com/ja-jp/office/5c7397b7-19c7-4893-84fe-d02e8fa5df05" rel="noopener">OneDrive や SharePoint からファイルとフォルダーをダウンロードする</a>）。</p>
+<p>一括ダウンロードには上限があります。同じヘルプによると、サイズ制限は「.zip ファイルあたり 10 GB、全体では 20 GB」、ファイルの合計数は10,000までです。何年分もあるなら、年ごとなどに分けてダウンロードすることになります。</p>
+<p>ダウンロードした.zipを展開したら、USBケーブルでスマートフォンにつなぎます。スマートフォン側で [このデバイスを USB で充電中] の通知をタップし、[USB の使用] で [ファイル転送] を選ぶと、パソコンからファイルをドラッグできるようになります（Googleのヘルプ：<a href="https://support.google.com/android/answer/9064445?hl=ja" rel="noopener">パソコンと Android デバイス間でファイルを転送する</a>。このヘルプが説明しているのはWindowsとChromebookの手順です）。写真は <code>DCIM/Camera</code> に入れます。</p>
+<p>パソコンのブラウザーからGoogle フォトに直接アップロードする方法もあります。photos.google.com を開き、右上の「写真を作成、追加する」アイコンから [写真を読み込む] を選びます（Googleのヘルプ：<a href="https://support.google.com/photos/answer/6193313?hl=ja&amp;co=GENIE.Platform%3DDesktop" rel="noopener">写真や動画をバックアップする（パソコン）</a>）。</p>
+<aside class="callout">古いPixelの無料バックアップを使うつもりなら、パソコンから直接アップロードせず、Pixelに入れてからバックアップしてください。Googleのヘルプが無料としているのは「そのデバイスから」バックアップした写真と動画です。</aside>
+<p>パソコンにも写真のコピーを残したい人に向いています。パソコンに写真が入るだけの空き容量が要り、OneDrive側の元ファイルは移し終えたものを自分で選んで削除します。</p>
+<h2>方法2：OneDriveの公式アプリで保存する</h2>
+<p>Android版のOneDriveアプリには、ファイルをスマートフォンに保存する機能があります。Microsoftのヘルプ（<a href="https://support.microsoft.com/ja-jp/office/c81487ff-47e4-480e-98f8-7912f78b5246" rel="noopener">OneDrive ファイルをモバイルにダウンロードする方法</a>）の手順は次のとおりです。</p>
+<ol><li>OneDriveアプリで、保存したいファイルのあるフォルダーを開きます。サムネイルではなくリスト表示にしておきます。</li><li>ファイルを1つ長押しし、ほかのファイルは名前の横の丸をタップして選びます。</li><li>右上の [その他] から [保存] をタップします。</li><li>[この場所に保存] の矢印をタップして保存先のフォルダーを選び、[保存] をタップします。</li></ol>
+<p>ヘルプにあるのはファイルを選んで保存する手順で、フォルダーごと保存する方法は書かれていません。旅行1回分など、移したい写真が少ないときはこれで足ります。保存されるのはコピーなので、OneDrive側の元ファイルは自分で削除します。</p>
+<h2>方法3：同期アプリを使う</h2>
+<p>古いPixelをGoogle フォトの「アップロード専用機」にしている方のブログでは、FolderSyncやSyncthing系のアプリが登場します。私たちはどちらも使っていないので、各公式サイトに書かれていることだけを紹介します。</p>
+<ul><li><strong>FolderSync</strong>：<a href="https://foldersync.io/" rel="noopener">公式サイト</a>では、端末とクラウドや自前のサーバーとのあいだで自動同期とバックアップを行うアプリと説明されています。対応サービスにOneDriveが挙げられており、一方向または双方向の同期、スケジュール実行に対応すると書かれています。</li><li><strong>Syncthing</strong>：<a href="https://syncthing.net/" rel="noopener">公式サイト</a>では、2台以上のコンピューターのあいだでファイルを同期するもので、中央のサーバーは無いと説明されています。OneDriveなどのクラウドサービスについての記載はありません。</li></ul>
+<p>設定に慣れていて、決まった時間に自動で動かしたい人に向いています。OneDriveの元ファイルがどう扱われるかは、アプリと設定によって変わります。それぞれの説明で確認し、最初は枚数の少ないフォルダで試してから広げると安心です。</p>
+<h2>方法4：DriveSyncを使う</h2>
+<p><a href="https://play.google.com/store/apps/details?id=com.epcompany.drivesync&hl=ja&referrer=utm_source%3Dsite%26utm_medium%3Dblog%26utm_campaign%3Dja-onedrive-to-google-photos-transfer-methods" rel="noopener">DriveSync</a>は、OneDriveの写真と動画をスマートフォンへ「移す」ためのアプリです。</p>
+<figure><img src="../../../img/ja/01-move.webp" width="360" height="640" loading="lazy" alt="移動画面。OneDriveからDCIM/Cameraへ、移すファイルの種類を選びます"><figcaption>移動画面。OneDriveからDCIM/Cameraへ、移すファイルの種類を選びます</figcaption></figure>
+<ul><li>写真と動画は、フォルダを選ばなくても <code>DCIM/Camera</code> に保存されます（Android 10以降。アプリ自体はAndroid 8以降で動きます）。</li><li>ファイルを変えずにコピーし、サイズとハッシュで検証して、確認できたものだけOneDrive側の元ファイルを削除します。削除された元ファイルはOneDriveのごみ箱に入るので、復元できます。</li><li>OneDrive全体の画像、画像+動画、すべてのファイルをまとめて移すことも、ファイルやフォルダを選ぶこともできます。</li><li>ファイルはスマートフォンとMicrosoftのあいだで直接やり取りします。DriveSyncのサーバーはなく、サインインはMicrosoft公式のものです。</li></ul>
+<p>できないこと、制限も書いておきます。</p>
+<ul><li><strong>予約や自動の繰り返しはありません。</strong> 移すたびに自分で開始します。定期的に自動で動かしたい方には、方法3のほうが合います。</li><li>無料プランは同時3件、1ファイル最大100MB、広告ありです。100MBを超えるファイルは移されず、OneDriveにそのまま残ります。プレミアム（買い切り。サブスクリプションではありません）は同時10件、1ファイル最大4GB、広告なしです。</li><li>写真の中の撮影日時（Exif）は残りますが、OneDrive上の日付は引き継ぎません。撮影日時の記録がないファイル（スクリーンショットなど）は、Google フォトで移した日の写真として並ぶことがあります。多い場合は数枚で試してください。</li><li>動作を確認しているのは、個人用のMicrosoftアカウントのOneDriveです。</li></ul>
+<p>枚数が多く、元ファイルを1件ずつ見比べて消す手間を省きたい人に向いています。サインインする前にサンプルファイルでアプリ全体を試せます。ほかの方法と組み合わせて、写真はDriveSyncで移し、残った大きな動画だけパソコンでダウンロードする、という分け方もできます。</p>
+<h2>移したあとにやること</h2>
+<p>どの方法でも、最後の2つは同じです。</p>
+<p><strong>Google フォトのバックアップを確かめる。</strong> Google フォト アプリでプロフィール写真をタップすると、バックアップの状態が表示されます。終わっていれば「バックアップが完了しました」と表示されます。</p>
+<p><strong>OneDriveのごみ箱を空にする。</strong> OneDriveで削除したファイルはごみ箱に移動し、ごみ箱の中身も容量に数えられます。ブラウザーでOneDriveを開き、左側の [ごみ箱] から完全に削除して、はじめて容量が空きます。詳しくは「<a href="../onedrive-storage-full-delete-not-freeing/">ファイルを削除しても容量が減らない理由と、空ける順番</a>」にまとめています。</p>
+<aside class="callout">ごみ箱から消したものは、OneDriveからは取り戻せません。古いPixelの無料バックアップ（Pixel 2〜5）でGoogle フォトに残るのは、圧縮された「保存容量の節約画質」の写真です。元のファイルが大事な方は、ごみ箱を空にする前に、元のファイルを外付けSSDなど別の場所にも保管してください。</aside>
+<h2>古いPixelで無料バックアップを使う場合</h2>
+<p>Googleのヘルプ（<a href="https://support.google.com/photos/answer/6220791?hl=ja&amp;co=GENIE.Platform%3DAndroid" rel="noopener">写真と動画のバックアップの画質を選択する</a>）によると、Pixel 3a～5から保存容量の節約画質でバックアップした写真と動画は、無制限かつ無料で保存できます。元の画質のまま無料なのは第1世代のPixelだけです。ヘルプに終了時期は書かれていませんが、Googleが条件を変えることはあります。</p>
+<p>ほかの端末で撮った写真を移した場合にどう数えられるかは、ヘルプにはっきり書かれていません。まとめて移す前に、少ない枚数でバックアップして、Google アカウントの使用量が増えないことを確かめてください。</p>
+<ul><li>手元のPixelが対象かどうか：<a href="../pixel-google-photos-unlimited-models/">無料・無制限でバックアップできるPixelはどれ？</a></li><li>Pixelを使った手順を最初から最後まで：<a href="../onedrive-photos-to-pixel-google-photos/">OneDriveの写真を古いPixelに移して、Google フォトにバックアップする方法</a></li><li>この方法を初めて聞いた方：<a href="../old-pixel-google-photos-free-backup/">古いPixelでGoogle フォトを容量無制限にする方法【入門】</a></li></ul>
+<p>DriveSyncは独立したアプリで、MicrosoftやGoogleとの提携や承認を受けたものではありません。</p>
+  <aside class="getapp"><img src="../../../img/icon-180.png" width="56" height="56" alt=""><div><strong>DriveSync: OneDriveからスマホへ</strong><p>OneDriveの写真をPixelに移してGoogle フォトでバックアップ。検証後に元ファイルを削除します。</p></div><a class="badge" href="https://play.google.com/store/apps/details?id=com.epcompany.drivesync&hl=ja&referrer=utm_source%3Dsite%26utm_medium%3Dblog%26utm_campaign%3Dja-onedrive-to-google-photos-transfer-methods" rel="noopener"><img src="../../../img/badge-ja.png" alt="Google Play で手に入れよう" height="48"></a></aside>
+  <section class="more"><h2>ほかのガイド</h2><ul class="postlist"><li><a href="../onedrive-storage-full-delete-not-freeing/"><span class="pt">OneDriveの容量がいっぱい。ファイルを削除しても容量が減らない理由と、空ける順番</span><span class="pd">OneDriveでファイルを消したのに容量が減らない。原因はごみ箱、Outlookの添付ファイル、PC側の「空き領域を増やす」の勘違いなどです。Microsoftのヘルプにそって、確認と空け方を順番にまとめました。</span><time datetime="2026-11-27">2026-11-27</time></a></li><li><a href="../pixel-google-photos-unlimited-models/"><span class="pt">Google フォトに無料・無制限でバックアップできるPixelはどれ？対象機種と画質、いつまで使えるか</span><span class="pd">Google フォトの無料・無制限バックアップが使えるのはPixel 5以前で、画質の条件は機種ごとに違います。Pixel 5aは対象か、画質はどうなるか、いつまで使えるかを、Googleのヘルプの記載にそってまとめました。</span><time datetime="2026-11-26">2026-11-26</time></a></li><li><a href="../old-pixel-google-photos-free-backup/"><span class="pt">【一生無料】Google フォトを容量無制限に。古いPixelを使う裏技、知らないと損です</span><span class="pd">Google Oneにお金を払う前に読んでください。Pixel 5以前のPixelが1台あれば、写真はずっと無料・容量無制限でGoogle フォトに保存できます。Googleのヘルプにも書かれている裏技を、ゼロから解説します。</span><time datetime="2026-11-26">2026-11-26</time></a></li></ul></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="links"><a href="../../../ja/">DriveSync</a> · <a href="https://jkinject.github.io/drivesync-privacy/">プライバシーポリシー</a> · <a href="mailto:support@lalatap.kr">お問い合わせ</a></p>
+</footer>
+</body>
+</html>
