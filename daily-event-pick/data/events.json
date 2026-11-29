@@ -5,7 +5,7 @@
     "tagline": "오늘 마감 임박 경품 이벤트",
     "instagram": "https://www.instagram.com/daily.event.pick/",
     "disclaimer": "경품·마감은 기관 공지 기준이며 변동될 수 있습니다.",
-    "updated_at": "2026-11-29T06:50:00+09:00"
+    "updated_at": "2026-11-30T06:25:00+09:00"
   },
   "days": [
     {
@@ -1274,7 +1274,7 @@
     },
     {
       "date": "2026-11-29",
-      "label": "오늘",
+      "label": "11월 29일",
       "headline": "오늘 추가된 경품",
       "sub": "5건 · 마감 빠른 순",
       "events": [
@@ -1322,6 +1322,59 @@
           "deadline": "2026-12-17",
           "url": "https://forms.gle/H2HsF2KXPA2Kn7Z8A",
           "id": "ev-b1545edab5"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "label": "오늘",
+      "headline": "오늘 추가된 경품",
+      "sub": "5건 · 마감 빠른 순",
+      "events": [
+        {
+          "org": "산림청",
+          "title": "2026 I LOVE WOOD 대국민 설문조사 이벤트",
+          "prize": "GS25 모바일 상품권 5,000원",
+          "winners": "100명 추첨",
+          "deadline": "2026-11-30",
+          "url": "https://forms.gle/yMTVPFGs1JGbm57e7",
+          "id": "ev-42e137189c"
+        },
+        {
+          "org": "국립춘천병원",
+          "title": "2026년 '어떻게 생각해?' 정신건강 인식 이벤트",
+          "prize": "네이버페이 기프티콘 5,000원",
+          "winners": "30명 추첨",
+          "deadline": "2026-12-01",
+          "url": "https://form.naver.com/response/9X1kVI68YOp",
+          "id": "ev-d4e78a050a"
+        },
+        {
+          "org": "한국여성인권진흥원",
+          "title": "2026년 여성폭력방지 정책 홍보 인지도 조사",
+          "prize": "음료 교환권",
+          "winners": "50명 추첨",
+          "deadline": "2026-12-01",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSehYxsXvPt4TRQMThOq_ywiWJ6oC1EaELBfhL8usjs1BL17Ug/viewform",
+          "id": "ev-a9bb2a92fd"
+        },
+        {
+          "org": "한국중소벤처기업유통원",
+          "title": "인지도 설문조사 이벤트",
+          "prize": "네이버페이 3,000원",
+          "winners": "100명 추첨",
+          "deadline": "2026-12-02",
+          "url": "https://forms.gle/WRYMq1NgzqehRfC98",
+          "id": "ev-07cfa34162"
+        },
+        {
+          "org": "국가가뭄정보포털",
+          "title": "사용자 만족도 조사 이벤트",
+          "prize": "갤럭시 버즈4 프로·에어팟5·스타벅스 1만원",
+          "winners": "103명 추첨",
+          "deadline": "2026-12-09",
+          "url": "https://www.drought.go.kr/menu/surv/satisfactionSurv.do",
+          "id": "ev-855a669ca7"
         }
       ]
     }
