@@ -51,6 +51,7 @@
 <p>画質は、Google フォト アプリの上部にあるプロフィール写真から [Google フォトの設定] → [バックアップ] → [写真と動画の画質] で確認できます。Pixel 3a〜5で無料の範囲に収めたい場合は「保存容量の節約画質」を選びます。</p>
 <p>保存先を <code>DCIM/Camera</code> にするのは、Google フォトが追加の設定なしでバックアップするフォルダだからです。ほかのフォルダに入れた場合は、そのフォルダのバックアップを自分でオンにする必要があります。</p>
 <h2>OneDriveの写真をPixelに移す方法</h2>
+<p>方法は大きく4つあります。それぞれの詳しい手順と比較は「<a href="../onedrive-to-google-photos-transfer-methods/">OneDriveの写真をGoogle フォトに移行する4つの方法を比較</a>」に分けました。</p>
 <h3>パソコンを経由する</h3>
 <p>ブラウザーでOneDriveから写真をダウンロードし、USBでつないだPixelの <code>DCIM/Camera</code> にコピーします。アプリは要りませんが、パソコンに空き容量が必要で、OneDriveの元ファイルは自分で消します。</p>
 <h3>OneDriveの公式アプリで保存する</h3>
@@ -60,10 +61,10 @@
 <h3>DriveSyncを使う</h3>
 <p><a href="https://play.google.com/store/apps/details?id=com.epcompany.drivesync&hl=ja&referrer=utm_source%3Dsite%26utm_medium%3Dblog%26utm_campaign%3Dja-onedrive-photos-to-pixel-google-photos" rel="noopener">DriveSync</a>は、まさにこの作業のために作ったアプリです。</p>
 <ul><li>写真と動画を、フォルダを選ばずに <code>DCIM/Camera</code> へ直接保存します（Android 10以降。アプリ自体はAndroid 8以降で動きます）。</li><li>ファイルは元のまま、1バイトも変えずにPixelへ移します。まずコピーし、サイズとハッシュで検証して、確認できた場合にのみOneDrive側の元ファイルを削除します。</li><li>画像、画像+動画、すべてのファイルをまとめて移すことも、ファイルやフォルダを選ぶこともできます。</li><li>ファイルはスマートフォンとMicrosoftの間で直接やり取りします。DriveSyncのサーバーも新しいアカウントもなく、サインインはMicrosoft公式のものです。</li></ul>
-<figure><img src="../../../img/ja/04-confirm.webp" width="360" height="640" loading="lazy" alt="移動を始める前の確認画面。ファイル数、必要な空き容量、OneDriveのごみ箱についての注意が表示されます（スクリーンショットは英語版です。アプリは日本語に対応しています）"><figcaption>移動を始める前の確認画面。ファイル数、必要な空き容量、OneDriveのごみ箱についての注意が表示されます（スクリーンショットは英語版です。アプリは日本語に対応しています）</figcaption></figure>
+<figure><img src="../../../img/ja/04-confirm.webp" width="360" height="640" loading="lazy" alt="移動を始める前の確認画面。ファイル数、必要な空き容量、OneDriveのごみ箱についての注意が表示されます"><figcaption>移動を始める前の確認画面。ファイル数、必要な空き容量、OneDriveのごみ箱についての注意が表示されます</figcaption></figure>
 <p>使い方は次のとおりです。</p>
 <ol><li>Pixelにインストールします（サインイン前にサンプルファイルで試せます）。</li><li>Microsoftアカウントでサインインします。</li><li>移す範囲を選ぶか、ファイルやフォルダを選びます。</li><li>確認して開始します。速度と残り時間が表示され、画面を消しても続きます。</li><li>終わったら移動履歴を確認し、失敗した項目は再試行します。</li></ol>
-<figure><img src="../../../img/ja/06-progress.webp" width="360" height="640" loading="lazy" alt="移動が終わったときの画面。完了、失敗、スキップの件数が表示されます（スクリーンショットは英語版です）"><figcaption>移動が終わったときの画面。完了、失敗、スキップの件数が表示されます（スクリーンショットは英語版です）</figcaption></figure>
+<figure><img src="../../../img/ja/06-progress.webp" width="360" height="640" loading="lazy" alt="移動が終わったときの画面。完了、失敗、スキップの件数が表示されます"><figcaption>移動が終わったときの画面。完了、失敗、スキップの件数が表示されます</figcaption></figure>
 <aside class="callout">無料プランは、同時3件、<strong>1ファイル最大100MB</strong>、広告ありです。100MBを超えるファイル（長めの動画など）は無料プランでは移せず、OneDriveに残ります。パソコン経由で移すか、プレミアム（買い切り。サブスクリプションではありません。同時10件、1ファイル最大4GB、広告なし）をご検討ください。</aside>
 <p>なお、動作を確認しているのは個人用のMicrosoftアカウントのOneDriveです。DriveSyncは独立したアプリで、MicrosoftやGoogleとの提携や承認を受けたものではありません。</p>
 <h2>OneDriveのごみ箱を空にして、はじめて容量が空きます</h2>
@@ -84,7 +85,7 @@
 <h2>おわりに</h2>
 <p>ここまでの作業は手作業でもできます。枚数が多くて1件ずつ確認していられないときは、DriveSyncを試してみてください。詳しくは<a href="../../../ja/">紹介ページ</a>へ。</p>
   <aside class="getapp"><img src="../../../img/icon-180.png" width="56" height="56" alt=""><div><strong>DriveSync: OneDriveからスマホへ</strong><p>OneDriveの写真をPixelに移してGoogle フォトでバックアップ。検証後に元ファイルを削除します。</p></div><a class="badge" href="https://play.google.com/store/apps/details?id=com.epcompany.drivesync&hl=ja&referrer=utm_source%3Dsite%26utm_medium%3Dblog%26utm_campaign%3Dja-onedrive-photos-to-pixel-google-photos" rel="noopener"><img src="../../../img/badge-ja.png" alt="Google Play で手に入れよう" height="48"></a></aside>
-  <section class="more"><h2>ほかのガイド</h2><ul class="postlist"><li><a href="../onedrive-to-google-photos-transfer-methods/"><span class="pt">OneDriveの写真をGoogle フォトに移行する4つの方法を比較｜パソコン経由・公式アプリ・同期アプリ・DriveSync</span><span class="pd">OneDriveの写真をGoogle フォトへ移行する方法を、必要なもの、一括ダウンロードの上限、元ファイルの消し方で比べました。手順はMicrosoftとGoogleの日本語ヘルプで確認した内容です。</span><time datetime="2026-11-30">2026-11-30</time></a></li><li><a href="../onedrive-storage-full-delete-not-freeing/"><span class="pt">OneDriveの容量がいっぱい。ファイルを削除しても容量が減らない理由と、空ける順番</span><span class="pd">OneDriveでファイルを消したのに容量が減らない。原因はごみ箱、Outlookの添付ファイル、PC側の「空き領域を増やす」の勘違いなどです。Microsoftのヘルプにそって、確認と空け方を順番にまとめました。</span><time datetime="2026-11-27">2026-11-27</time></a></li><li><a href="../pixel-google-photos-unlimited-models/"><span class="pt">Google フォトに無料・無制限でバックアップできるPixelはどれ？対象機種と画質、いつまで使えるか</span><span class="pd">Google フォトの無料・無制限バックアップが使えるのはPixel 5以前で、画質の条件は機種ごとに違います。Pixel 5aは対象か、画質はどうなるか、いつまで使えるかを、Googleのヘルプの記載にそってまとめました。</span><time datetime="2026-11-26">2026-11-26</time></a></li></ul></section>
+  <section class="more"><h2>ほかのガイド</h2><ul class="postlist"><li><a href="../onedrive-to-google-photos-transfer-methods/"><span class="pt">OneDriveの写真をGoogle フォトに移行する4つの方法を比較｜パソコン経由・公式アプリ・同期アプリ・DriveSync</span><span class="pd">OneDriveの写真をGoogle フォトへ移行する方法を、必要なもの、一括ダウンロードの上限、元ファイルの消し方で比べました。手順はMicrosoftとGoogleの日本語ヘルプで確認した内容です。</span><time datetime="2026-11-30">2026-11-30</time></a></li><li><a href="../onedrive-storage-full-delete-not-freeing/"><span class="pt">OneDriveの容量がいっぱい。ファイルを削除しても容量が減らない理由と、空ける順番</span><span class="pd">OneDriveでファイルを消したのに容量が減らない。原因はごみ箱、Outlookの添付ファイル、PC側の「空き領域を増やす」の勘違いなどです。Microsoftのヘルプにそって、確認と空け方を順番にまとめました。</span><time datetime="2026-11-27">2026-11-27</time></a></li><li><a href="../pixel-google-photos-unlimited-models/"><span class="pt">PixelのGoogle フォト無制限、対象機種はどれ？Pixel 5以前の画質条件と、いつまで使えるか</span><span class="pd">PixelのGoogle フォト無料・無制限バックアップは、対象機種がPixel 5以前です。Pixel 3a〜5は「保存容量の節約画質」での無制限で、元の画質のまま無料なのは第1世代だけ。Pixel 5aは対象か、いつまで使えるかを、Googleの日本語ヘルプ（2026年12月1日確認）にそって整理しました。</span><time datetime="2026-11-26">2026-11-26</time></a></li></ul></section>
 </article>
 </main>
 <footer class="wrap foot">
