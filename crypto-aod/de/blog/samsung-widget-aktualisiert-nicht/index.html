@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samsung-Widget aktualisiert nicht? Standby, Akkuoptimierung und „Wecker und Erinnerungen“ prüfen | Crypto AOD</title>
+<meta name="description" content="Wenn ein Widget auf dem Galaxy stehen bleibt, liegt es meist an Standby, Akkuoptimierung oder Energiesparmodus. Ursachen und Einstellungen der Reihe nach.">
+<link rel="canonical" href="https://jkinject.github.io/crypto-aod/de/blog/samsung-widget-aktualisiert-nicht/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Samsung-Widget aktualisiert nicht? Standby, Akkuoptimierung und „Wecker und Erinnerungen“ prüfen", "description": "Wenn ein Widget auf dem Galaxy stehen bleibt, liegt es meist an Standby, Akkuoptimierung oder Energiesparmodus. Ursachen und Einstellungen der Reihe nach.", "datePublished": "2026-12-02", "inLanguage": "de", "mainEntityOfPage": "https://jkinject.github.io/crypto-aod/de/blog/samsung-widget-aktualisiert-nicht/", "image": "https://jkinject.github.io/crypto-aod/img/og-de.png", "author": {"@type": "Organization", "name": "Crypto AOD", "url": "https://jkinject.github.io/crypto-aod/de/"}, "publisher": {"@type": "Organization", "name": "Crypto AOD", "logo": {"@type": "ImageObject", "url": "https://jkinject.github.io/crypto-aod/img/icon-512.png"}}}</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto AOD">
+<meta property="og:title" content="Samsung-Widget aktualisiert nicht? Standby, Akkuoptimierung und „Wecker und Erinnerungen“ prüfen | Crypto AOD">
+<meta property="og:description" content="Wenn ein Widget auf dem Galaxy stehen bleibt, liegt es meist an Standby, Akkuoptimierung oder Energiesparmodus. Ursachen und Einstellungen der Reihe nach.">
+<meta property="og:url" content="https://jkinject.github.io/crypto-aod/de/blog/samsung-widget-aktualisiert-nicht/">
+<meta property="og:image" content="https://jkinject.github.io/crypto-aod/img/og-de.png">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F2A24">
+<link rel="icon" href="../../../img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../img/icon-180.png">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="../../../de/"><img src="../../../img/icon-64.png" width="32" height="32" alt="">Crypto AOD</a>
+    <div class="nav"><a class="navlink" href="../../../de/blog/">Anleitungen</a></div>
+  </div>
+</header>
+<main>
+<article class="wrap post">
+  <p class="crumb"><a href="../">Anleitungen</a></p>
+  <h1>Samsung-Widget aktualisiert nicht? Standby, Akkuoptimierung und „Wecker und Erinnerungen“ prüfen</h1>
+  <p class="byline">Vom Entwickler von Crypto AOD · <time datetime="2026-12-02">2026-12-02</time></p>
+  <p>Das Wetter von gestern, ein Kurs von heute Morgen, ein Akkustand, der seit Stunden gleich bleibt: Wenn ein Widget auf dem Galaxy nicht mehr aktualisiert, ist fast nie das Widget kaputt. Meistens hat One UI die App dahinter schlafen gelegt, um Akku zu sparen. Diese Anleitung geht die Ursachen der Reihe nach durch, für Widgets auf dem Startbildschirm genauso wie für die auf dem Sperrbildschirm und im Always On Display.</p>
+<p>Ich entwickle selbst eine Widget-App (Crypto AOD, allein und ohne Team) und habe mit genau diesen Einstellungen bei der Entwicklung viel Zeit verbracht. Die Schritte gelten aber für jede App, deren Widget im Hintergrund Daten nachlädt.</p>
+<h2>Erst prüfen: Steht das Widget wirklich?</h2>
+<p>Bevor du Einstellungen änderst, lohnt ein kurzer Test:</p>
+<ol><li><strong>Zeitstempel suchen.</strong> Viele Widgets zeigen klein an, wann sie zuletzt aktualisiert wurden. Liegt die Uhrzeit weit zurück, steht das Widget tatsächlich.</li><li><strong>Widget antippen.</strong> Viele Widgets laden beim Antippen neu oder haben dafür ein kleines Pfeil-Symbol.</li><li><strong>App öffnen.</strong> Zeigt die App frische Daten und das Widget springt danach mit, funktioniert der Abruf. Dann fehlt nur die Erlaubnis, im Hintergrund zu arbeiten, und du bist in dieser Anleitung richtig.</li><li><strong>Verbindung prüfen.</strong> Zeigt auch die App alte Daten, liegt es eher am Netz oder am Anbieter der Daten als am Akku-Management.</li></ol>
+<h2>Warum Widgets auf dem Galaxy stehen bleiben</h2>
+<p>Ein Widget ist kein laufendes Programm. Es ist ein Bild, das die App von Zeit zu Zeit neu zeichnet. Dafür muss die App im Hintergrund kurz aufwachen dürfen, und genau das schränken Android und One UI an mehreren Stellen ein:</p>
+<div class="tablewrap"><table><thead><tr><th>Bremse</th><th>Was passiert</th><th>Wo du es änderst</th></tr></thead><tbody><tr><td>Standby für nicht verwendete Apps</td><td>Apps, die du länger nicht geöffnet hast, laufen im Hintergrund nur noch gelegentlich oder gar nicht</td><td>Einstellungen → Akku → Grenzen der Hintergrundnutzung</td></tr><tr><td>Akkuoptimierung der einzelnen App</td><td>Android verschiebt Hintergrundarbeit, vor allem bei ausgeschaltetem Display</td><td>Einstellungen → Apps → die App → Akku</td></tr><tr><td>Fehlende Berechtigung „Wecker und Erinnerungen“</td><td>Die App darf sich nicht auf einen genauen Zeitpunkt wecken lassen</td><td>Einstellungen → Apps → die App</td></tr><tr><td>Energiesparmodus</td><td>Hintergrundfunktionen werden zusätzlich gedrosselt</td><td>Einstellungen → Akku → Energiesparen</td></tr></tbody></table></div>
+<p>Die Pfade zu Standby und Energiesparen stammen aus Samsungs deutscher Anleitung (<a href="https://www.samsung.com/de/support/mobile-devices/wie-optimiere-ich-die-akkulaufzeit-meines-galaxy-smartphones/" rel="noopener">Galaxy Smartphone: Akkuverbrauch reduzieren</a>, Stand Oktober 2026). Die Einträge in den App-Infos beschreibt Samsung dort nicht, sie können je nach Gerät und One-UI-Version etwas anders heißen.</p>
+<h2>1. Standby: der häufigste Grund</h2>
+<p>Samsung unterscheidet drei Listen und beschreibt sie so:</p>
+<ul><li><strong>„Apps im Standby“</strong>: Apps werden nur gelegentlich im Hintergrund ausgeführt. Aktualisierungen und Benachrichtigungen können verzögert sein.</li><li><strong>„Apps in tiefem Standby“</strong>: Apps werden nicht im Hintergrund ausgeführt und sind erst wieder aktiv, wenn du sie öffnest.</li><li><strong>„Apps, die nie im Standby sind“</strong>: Apps werden nicht in den Standby versetzt und können weiterhin im Hintergrund ausgeführt werden.</li></ul>
+<p>Dazu kommt der Schalter „Standby für nicht verwendete Apps“. Ist er an, schiebt One UI Apps, die du länger nicht verwendet hast, von selbst in den Standby. Für Widget-Apps ist das tückisch: Man schaut täglich aufs Widget, öffnet die App aber nie, und für das System gilt sie damit als unbenutzt.</p>
+<p>So nimmst du eine App aus:</p>
+<ol><li>„Einstellungen“ öffnen und „Akku“ antippen. Auf älteren Geräten heißt der Weg „Akku und Gerätewartung“ und dann „Akku“ (<a href="https://www.samsung.com/de/support/mobile-devices/hintergrundnutzung-von-apps/" rel="noopener">Samsung: Hintergrund-Nutzung von Apps anpassen</a>).</li><li>„Grenzen der Hintergrundnutzung“ antippen.</li><li>„Apps, die nie im Standby sind“ wählen.</li><li>Über das Plus-Symbol die App mit dem Widget hinzufügen.</li></ol>
+<p>Sieh bei der Gelegenheit in die beiden anderen Listen. Steht die App dort schon, hat das System sie bereits schlafen gelegt.</p>
+<h2>2. Akkuoptimierung der App</h2>
+<p>Unabhängig von den Standby-Listen hat jede App eine eigene Akku-Einstellung: Einstellungen → Apps → App auswählen → „Akku“. Dort stehen in der Regel drei Stufen zur Wahl, „Uneingeschränkt“, „Optimiert“ und „Eingeschränkt“ (Bezeichnungen können je nach Gerät abweichen).</p>
+<ul><li><strong>„Optimiert“</strong> ist der Standard. Für Widgets mit langen Abständen reicht das normalerweise.</li><li><strong>„Uneingeschränkt“</strong> brauchst du, wenn ein Widget in kurzen Abständen aktualisieren soll, auch wenn das Handy länger unbewegt auf dem Tisch liegt.</li><li><strong>„Eingeschränkt“</strong> hält die App im Hintergrund an. Ein Widget dieser App bleibt stehen, bis du die App wieder öffnest.</li></ul>
+<h2>3. „Wecker und Erinnerungen“</h2>
+<p>Diese Berechtigung klingt nach Wecker-Apps, betrifft aber auch Widgets. Ohne sie darf sich eine App nur ungefähr wecken lassen: Android sammelt solche Aufträge und führt sie gebündelt aus, wenn es dem System passt. Wiederkehrende Hintergrundarbeit ist auf diesem Weg ohnehin nur etwa alle 15 Minuten möglich. Ein Widget, das öfter aktualisieren soll, braucht deshalb genaue Weckzeiten und damit diese Berechtigung.</p>
+<p>Du findest sie in den App-Infos der jeweiligen App oder gesammelt unter Einstellungen → Apps → Menü mit den drei Punkten → „Spezieller Zugriff“ → „Wecker und Erinnerungen“ (Bezeichnungen können je nach Gerät abweichen).</p>
+<h2>4. Energiesparmodus und ruhendes Gerät</h2>
+<p>Unter Einstellungen → Akku → „Energiesparen“ lässt sich laut Samsung festlegen, welche Funktionen der Energiesparmodus einschränkt. Solange er läuft, musst du mit selteneren Aktualisierungen rechnen. Außerdem ist das Always On Display im Energiesparmodus aus (<a href="https://www.samsung.com/ch/support/mobile-devices/verwendungshinweise-fur-das-always-on-display/" rel="noopener">Samsung Schweiz</a>). Sperrbildschirm-Widgets siehst du dann erst, wenn du das Display einschaltest.</p>
+<p>Auch ohne Energiesparmodus gilt: Liegt das Handy lange unbewegt und ohne Ladekabel, fährt Android die Hintergrundaktivität herunter. Einzelne verspätete Aktualisierungen in der Nacht sind normal und kein Fehler der App.</p>
+<h2>Die Reihenfolge zum Abhaken</h2>
+<ol><li>App öffnen und prüfen, ob sie selbst frische Daten bekommt.</li><li>Intervall in der App ansehen. Manche Apps stehen ab Werk auf einem langen Abstand.</li><li>App unter „Apps, die nie im Standby sind“ eintragen.</li><li>In den App-Infos „Akku“ auf „Uneingeschränkt“ stellen, falls du ein kurzes Intervall nutzt.</li><li>„Wecker und Erinnerungen“ erlauben, falls die App das für kurze Intervalle verlangt.</li><li>Energiesparmodus ausschalten und einige Intervalle abwarten.</li><li>Hilft das alles nicht: App und System aktualisieren, Handy neu starten, das Widget entfernen und neu anlegen. Wie das auf dem Sperrbildschirm geht, steht in <a href="../samsung-sperrbildschirm-widgets-hinzufuegen-entfernen/">Sperrbildschirm-Widgets hinzufügen, verschieben und entfernen</a>.</li></ol>
+<p>Bleibt ein Widget auch danach stehen, ist ein Fehler in der App wahrscheinlich. Dann hilft eine kurze Nachricht an den Entwickler mit Modell, One-UI-Version und gewähltem Intervall mehr als jede weitere Einstellung.</p>
+<h2>Wie Crypto AOD damit umgeht</h2>
+<p>Meine App zeigt Kryptokurse in Widgets auf dem Startbildschirm, auf dem Sperrbildschirm und im Always On Display (Sperrbildschirm und AOD nur auf Galaxy-Geräten mit One UI 7 oder neuer). An ihr lässt sich gut zeigen, wie die Punkte oben zusammenhängen:</p>
+<ul><li><strong>Drei Intervalle.</strong> 1, 5 oder 15 Minuten. 15 Minuten kommen ohne Sonderrechte aus. Für 1 und 5 Minuten braucht die App die Ausnahme von der Akkuoptimierung und „Wecker und Erinnerungen“, also genau die Abschnitte 2 und 3.</li><li><strong>Statusliste in der App.</strong> Der Tab „Einstellungen“ zeigt unter „Hintergrundaktualisierung“, ob beides gesetzt ist, und führt zu den passenden Systemseiten. Die Standby-Liste von Samsung kann eine App nicht auslesen. Deshalb steht dort nur der Hinweis, selbst nachzusehen, samt Button zu den Ausnahmen.</li><li><strong>Standby nach drei Tagen.</strong> Öffnest du die App drei Tage oder länger nicht, kann One UI sie in den Standby schicken, und die Widgets bleiben stehen. Die Ausnahme aus Abschnitt 1 verhindert das.</li><li><strong>Antippen aktualisiert sofort.</strong> Ein Tipp aufs Widget holt den aktuellen Kurs, auf dem Startbildschirm wie auf dem Sperrbildschirm. Währenddessen steht dort „Wird aktualisiert…“.</li><li><strong>Der letzte Stand bleibt.</strong> Scheitert ein Abruf oder bist du offline, bleiben der letzte Kurs und seine Uhrzeit stehen. Das Widget wird nicht leer.</li></ul>
+<figure><img src="../../../img/de/02-widgets.webp" width="360" height="640" loading="lazy" alt="Crypto AOD: Widgets für Startbildschirm und Sperrbildschirm"><figcaption>Crypto AOD: Widgets für Startbildschirm und Sperrbildschirm</figcaption></figure>
+<p>Kürzere Intervalle kosten mehr Akku, das gilt für jede App. Wer den Kurs nur ab und zu braucht, fährt mit 15 Minuten und einem Tipp aufs Widget am sparsamsten. Die Kurse sind Momentaufnahmen aus den öffentlichen Schnittstellen der Börsen und dienen nur der Information. Wie du die Widgets auf den Sperrbildschirm und ins AOD bekommst, steht in <a href="../kryptokurse-samsung-sperrbildschirm-aod/">Bitcoin-Kurs auf dem Samsung-Sperrbildschirm und im Always On Display anzeigen</a>.</p>
+<h2>Häufige Fragen</h2>
+<h3>Gilt das auch für Widgets auf dem Sperrbildschirm?</h3>
+<p>Ja. Ob ein Widget auf dem Startbildschirm oder auf dem Sperrbildschirm liegt, ändert nichts daran, dass die App dahinter im Hintergrund arbeiten muss. Standby und Akkuoptimierung wirken auf beide gleich.</p>
+<h3>Ich habe die Ausnahme gesetzt, aber das Widget hinkt nachts trotzdem hinterher. Warum?</h3>
+<p>Weil Android ein lange ruhendes Gerät zusätzlich bremst. Mit Ausnahme von der Akkuoptimierung und genauen Weckzeiten wird das deutlich seltener, ganz ausschließen lässt es sich nicht. Ein Tipp aufs Widget oder das Öffnen der App holt den aktuellen Stand.</p>
+<p>Wenn du Crypto AOD ausprobieren möchtest: <a href="https://play.google.com/store/apps/details?id=com.tim.aodticker&hl=de&referrer=utm_source%3Dsite%26utm_medium%3Dblog%26utm_campaign%3Dde-samsung-widget-aktualisiert-nicht" rel="noopener">Crypto AOD bei Google Play</a>, mehr zur App auf der <a href="../../../de/">Übersichtsseite</a>. Heißt ein Menü auf deinem Galaxy anders als hier beschrieben? Schreib mir gern an support@lalatap.kr, dann ergänze ich die Anleitung.</p>
+<p>Crypto AOD ist eine unabhängige App und steht in keiner Verbindung zu Samsung oder zu den genannten Börsen.</p>
+  <aside class="getapp"><img src="../../../img/icon-180.png" width="56" height="56" alt=""><div><strong>Crypto AOD: Kurse auf dem Sperrbildschirm</strong><p>Kryptokurse auch bei ausgeschaltetem Display: Sperrbildschirm-, AOD- und Startbildschirm-Widgets.</p></div><a class="badge" href="https://play.google.com/store/apps/details?id=com.tim.aodticker&hl=de&referrer=utm_source%3Dsite%26utm_medium%3Dblog%26utm_campaign%3Dde-samsung-widget-aktualisiert-nicht" rel="noopener"><img src="../../../img/badge-de.png" alt="Jetzt bei Google Play" height="48"></a></aside>
+  <section class="more"><h2>Weitere Anleitungen</h2><ul class="postlist"><li><a href="../samsung-sperrbildschirm-widgets-hinzufuegen-entfernen/"><span class="pt">Samsung Sperrbildschirm-Widgets hinzufügen, verschieben und entfernen (One UI 7 und 8)</span><span class="pd">So legst du auf dem Galaxy Widgets auf den Sperrbildschirm, ordnest sie an und entfernst sie wieder. Mit Lösungen, wenn eine App in der Liste fehlt.</span><time datetime="2026-11-29">2026-11-29</time></a></li><li><a href="../kryptokurse-samsung-sperrbildschirm-aod/"><span class="pt">Bitcoin-Kurs auf dem Samsung-Sperrbildschirm und im Always On Display anzeigen</span><span class="pd">Kryptokurse auf dem Galaxy-Sperrbildschirm und im Always On Display sehen, auch bei ausgeschaltetem Display: Voraussetzungen, Wege, Schritte und Grenzen.</span><time datetime="2026-11-27">2026-11-27</time></a></li></ul></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p>Die Kurse stammen aus den öffentlichen APIs der Börsen und dienen nur der Information. Nichts auf dieser Seite ist eine Anlageberatung.</p>
+  <p class="links"><a href="../../../de/">Crypto AOD</a> · <a href="https://jkinject.github.io/aod-ticker-privacy/">Datenschutzerklärung</a> · <a href="mailto:support@lalatap.kr">Kontakt</a></p>
+</footer>
+</body>
+</html>
