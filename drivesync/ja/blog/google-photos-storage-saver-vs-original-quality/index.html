@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google フォトの「保存容量の節約画質」と「元の画質」の違い｜Pixelの無制限で画質はどこまで落ちる？ | DriveSync</title>
+<meta name="description" content="保存容量の節約画質では、16MPを超える写真と1080pを超える動画が縮小され、写真は圧縮されます。Pixel 3a〜5で撮った写真・4K動画ではどうなるか、アプリとブラウザで画質設定が違って見える理由、元のファイルの残し方をGoogleの日本語ヘルプで整理しました。">
+<link rel="canonical" href="https://jkinject.github.io/drivesync/ja/blog/google-photos-storage-saver-vs-original-quality/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DriveSync">
+<meta property="og:title" content="Google フォトの「保存容量の節約画質」と「元の画質」の違い｜Pixelの無制限で画質はどこまで落ちる？ | DriveSync">
+<meta property="og:description" content="保存容量の節約画質では、16MPを超える写真と1080pを超える動画が縮小され、写真は圧縮されます。Pixel 3a〜5で撮った写真・4K動画ではどうなるか、アプリとブラウザで画質設定が違って見える理由、元のファイルの残し方をGoogleの日本語ヘルプで整理しました。">
+<meta property="og:url" content="https://jkinject.github.io/drivesync/ja/blog/google-photos-storage-saver-vs-original-quality/">
+<meta property="og:image" content="https://jkinject.github.io/drivesync/img/og.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2257D6">
+<link rel="icon" href="../../../img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../img/icon-180.png">
+<link rel="stylesheet" href="../../../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Google フォトの「保存容量の節約画質」と「元の画質」の違い｜Pixelの無制限で画質はどこまで落ちる？", "description": "保存容量の節約画質では、16MPを超える写真と1080pを超える動画が縮小され、写真は圧縮されます。Pixel 3a〜5で撮った写真・4K動画ではどうなるか、アプリとブラウザで画質設定が違って見える理由、元のファイルの残し方をGoogleの日本語ヘルプで整理しました。", "datePublished": "2026-12-03", "inLanguage": "ja", "mainEntityOfPage": "https://jkinject.github.io/drivesync/ja/blog/google-photos-storage-saver-vs-original-quality/", "image": "https://jkinject.github.io/drivesync/img/og.png", "author": {"@type": "Organization", "name": "DriveSync", "url": "https://jkinject.github.io/drivesync/ja/"}, "publisher": {"@type": "Organization", "name": "DriveSync", "logo": {"@type": "ImageObject", "url": "https://jkinject.github.io/drivesync/img/icon-512.png"}}}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="../../../ja/"><img src="../../../img/icon-64.png" width="32" height="32" alt="">DriveSync</a>
+    <div class="nav"><a class="navlink" href="../../../ja/blog/">ガイド</a></div>
+  </div>
+</header>
+<main>
+<article class="wrap post">
+  <p class="crumb"><a href="../">ガイド</a></p>
+  <h1>Google フォトの「保存容量の節約画質」と「元の画質」の違い｜Pixelの無制限で画質はどこまで落ちる？</h1>
+  <p class="byline">DriveSync開発チーム · <time datetime="2026-12-03">2026-12-03</time></p>
+  <p>「古いPixelならGoogle フォトが無制限」と聞いて調べると、必ず出てくるのが「ただし保存容量の節約画質で」という条件です。では節約画質とは何で、元の画質と比べてどれくらい変わるのか。この記事は、その疑問だけに答えます。</p>
+<p>書いているのは、OneDriveの写真をPixelへ移すAndroidアプリ「DriveSync」の開発チームです。内容はGoogle フォト ヘルプの「<a href="https://support.google.com/photos/answer/6220791?hl=ja&amp;co=GENIE.Platform%3DAndroid" rel="noopener">写真と動画のバックアップの画質を選択する</a>」を中心に、2026年12月3日に日本語のヘルプで確認したものです。どのPixelが対象かは「<a href="../pixel-google-photos-unlimited-models/">PixelのGoogle フォト無制限、対象機種はどれ？</a>」にまとめています。</p>
+<h2>選べる画質は3つ</h2>
+<p>Google フォトのバックアップの画質は、ヘルプでは次の3つです。</p>
+<div class="tablewrap"><table><thead><tr><th>画質</th><th>ヘルプの説明</th><th>縮小される条件</th></tr></thead><tbody><tr><td>元の画質</td><td>撮影時と同じ解像度で保存され、画質は変更されない</td><td>なし</td></tr><tr><td>保存容量の節約画質（旧称「高画質」）</td><td>画質をやや下げて保存される。写真は容量を節約するために圧縮される</td><td>16MPを超える写真、1080pを超える動画</td></tr><tr><td>高速</td><td>モバイルデータを節約するための画質</td><td>3MPを超える写真、480pを超える動画</td></tr></tbody></table></div>
+<p>「高速」は、国や地域によっては設定に出てこない、とヘルプに書かれています。Pixelの無料・無制限の対象になるのは、第1世代が「元の画質」、Pixel 2〜5が「保存容量の節約画質」です。「高速」はPixelの特典とは関係がないので、選ぶ理由はほとんどありません。</p>
+<p>なお、Pixel以外の端末では、保存容量の節約画質でバックアップしたものもGoogle アカウントの保存容量にカウントされます。無料になるのは、ヘルプの言葉では「Google Pixel 5 以前の Google Pixel」の「そのデバイスから」バックアップしたものです。</p>
+<h2>節約画質で変わること</h2>
+<p>ヘルプに書かれている変化は、次のとおりです。</p>
+<ul><li>写真は容量を節約するために圧縮される</li><li>16MPを超える写真は、16MPに縮小される</li><li>1080pを上回る動画は、1080pにサイズ変更される</li><li>字幕など一部の情報が失われる可能性がある</li><li>.jpg などの別の画像形式に圧縮される場合がある</li></ul>
+<p>逆に、一部の写真や動画は圧縮されずに元のファイルサイズのまま保存されることがある、とも書かれています。例として、Androidのポートレート写真のような、複数の画像を含む .jpg ファイルが挙がっています。</p>
+<p>RAW、HDR、モーションフォトなどの扱いは、このヘルプには書かれていません。ここでは断定しないでおきます。</p>
+<h2>具体的にどれくらい変わるか</h2>
+<p>数字だけでは分かりにくいので、例で考えます。</p>
+<h3>Pixel 3a〜5で撮った写真</h3>
+<p>Googleのハードウェア仕様のヘルプでは、Pixel 3a、4、4a、4a (5G)、5の背面メインカメラは12.2メガピクセルです。16MPより小さいので、<strong>縮小はされません</strong>。ただし圧縮はされるので、ファイルは元と同じではありません。</p>
+<h3>ほかのスマホで撮った高画素の写真</h3>
+<p>最近のスマホには、50MPや200MPで撮れるモードがあるものがあります。こうした写真をPixelからバックアップすると、16MPに縮小されます。</p>
+<ul><li>50MP → 16MP：ピクセル数はおよそ3分の1</li><li>200MP → 16MP：ピクセル数はおよそ12分の1</li><li>16MPは、縦横比4:3ならおよそ4,600×3,460ピクセル</li></ul>
+<p>スマホの画面で全体を見るぶんには十分な大きさですが、大きく印刷したい、一部を切り抜いて使いたい、という写真では差が出ます。ヘルプも、16MPを超える写真や大きく印刷する写真には元の画質を勧めています。</p>
+<h3>4K動画</h3>
+<p>Pixel 3a〜5は、どれも4Kで動画を撮れます（仕様のヘルプより）。4K（3840×2160）の動画は、節約画質では1080p（1920×1080）になります。ピクセル数でいえば4分の1です。4Kで撮った子どもの動画などをそのまま残したい場合は、節約画質のバックアップだけに頼らないほうが安心です。</p>
+<h3>自分の写真で確かめる</h3>
+<p>どれくらい気になるかは、写真と見方によって違います。いちばん確実なのは、数枚で比べてみることです。</p>
+<ol><li>Pixelに写真を数枚入れて、節約画質でバックアップする</li><li>パソコンで photos.google.com を開き、同じ写真をダウンロードする</li><li>元のファイルと並べて、ピクセル数とファイルサイズ、拡大したときの見え方を比べる</li></ol>
+<p>大事な写真の種類（高画素の写真、4K動画など）を混ぜておくと、判断しやすくなります。</p>
+<h2>アプリとブラウザで画質の設定が違って見えるとき</h2>
+<p>「Pixelのアプリでは保存容量の節約画質になっているのに、パソコンのブラウザで設定を開くと元の画質になっている。どちらに合わせればいいのか」という質問を見かけます。</p>
+<p>ヘルプの「パソコン」のタブには、ブラウザで変えた画質は「ブラウザから Google フォトを使用しているときに行われたアップロードまたはバックアップにのみ適用されます」とあり、「他のデバイスのバックアップ設定には影響しません」と書かれています。Androidのタブにも、1台で変えた設定はほかの端末のバックアップ設定に影響しない、とあります。</p>
+<p>つまり、設定は端末ごとです。Pixelからの自動バックアップの画質は、Pixelのアプリで選んだものになります。ブラウザ側が元の画質でも、Pixelのバックアップには関係ありません。</p>
+<p>注意したいのは、ブラウザから直接アップロードした写真です。これはPixelの「そのデバイスから」のバックアップではないので、無料の対象になるとはヘルプに書かれていません。無料の範囲で使いたい写真は、ブラウザから上げずに、Pixelに入れてPixelからバックアップします。</p>
+<p>Pixelアプリでの画質の確認・変更の手順は、<a href="../pixel-google-photos-unlimited-models/">対象機種の記事</a>に載せています。変更するときに知っておきたいのは次の2点です。</p>
+<ul><li>端末に空き容量がないと、画質は変更できない</li><li>「高速」から節約画質や元の画質に変えると、端末にある既存の写真と動画がすべてもう一度アップロードされる</li></ul>
+<h2>「既存の写真を節約画質に変換」は別の機能</h2>
+<p>パソコン版のGoogle フォトには、[ストレージを管理] から「既存の写真と動画を保存容量の節約画質に変換」する機能があります。元の画質でバックアップ済みのものを変換して、Google アカウントの空き容量を増やすためのものです。</p>
+<p>これはPixelの特典とは別の話です。ヘルプには、無制限ストレージを使っている場合はこの設定が表示されない、変換できるのは1日1回だけ、とあります。元に戻せるかどうかは書かれていないので、使うなら、変換する写真の元のファイルを先に別の場所へ保管しておいてください。</p>
+<h2>元のファイルを残すには</h2>
+<p>節約画質でバックアップすると、Google フォトに残るのは圧縮・縮小されたものです。元のファイルが残るのは、バックアップする前に写真があった場所だけです。</p>
+<ul><li><strong>第1世代のPixel</strong>なら、元の画質のまま無料で残せます。</li><li><strong>Pixel 3a〜5</strong>では元の画質も選べますが、その分はGoogle アカウントの保存容量を使います。</li><li>それ以外は、<strong>パソコンや外付けドライブにも保管</strong>しておくのが確実です。</li></ul>
+<p>順番には気をつけてください。Pixelの空き容量を作るために「デバイスから削除」を使う前、OneDriveのごみ箱を空にする前が、元のファイルを別に保管する最後のタイミングです。パソコンへまとめてダウンロードする方法は「<a href="../onedrive-to-google-photos-transfer-methods/">OneDriveの写真をGoogle フォトに移行する4つの方法を比較</a>」で触れています。</p>
+<aside class="callout">Googleのヘルプに、Pixelの特典の終了時期は書かれていません。ただ、Googleはこれまでにも条件を変えてきました。始める前に上のヘルプを開いて、最新の内容を確かめてください。</aside>
+<h2>OneDriveの写真をPixelに移す場合</h2>
+<p>OneDriveにある写真をPixelに移してバックアップするなら、元のファイルはOneDrive側にあります。私たちの<a href="https://play.google.com/store/apps/details?id=com.epcompany.drivesync&hl=ja&referrer=utm_source%3Dsite%26utm_medium%3Dblog%26utm_campaign%3Dja-google-photos-storage-saver-vs-original-quality" rel="noopener">DriveSync</a>は、写真と動画を元のファイルのまま <code>DCIM/Camera</code> に保存し（Android 10以降）、サイズとハッシュで検証してからOneDriveの元ファイルを削除します。削除したファイルはOneDriveのごみ箱に入り、そこから復元できます。</p>
+<p>つまり、ごみ箱を空にするまでは、元のファイルがOneDriveに残っています。Pixel 2〜5で無料で残るのは節約画質のものなので、元のファイルが必要な写真は、ごみ箱を空にする前に別の場所にも保管してください。手順全体は「<a href="../onedrive-photos-to-pixel-google-photos/">OneDriveの写真を古いPixelに移して、Google フォトにバックアップする方法</a>」にまとめています。</p>
+<p>無料プランは1ファイル最大100MBで、それを超える長い動画などは移さずにOneDriveに残ります。4K動画のように元のまま取っておきたいファイルは、そのまま残しておく、という選び方もできます。</p>
+<p>DriveSyncは独立したアプリで、GoogleやMicrosoftとの提携や承認を受けたものではありません。</p>
+  <aside class="getapp"><img src="../../../img/icon-180.png" width="56" height="56" alt=""><div><strong>DriveSync: OneDriveからスマホへ</strong><p>OneDriveの写真をPixelに移してGoogle フォトでバックアップ。検証後に元ファイルを削除します。</p></div><a class="badge" href="https://play.google.com/store/apps/details?id=com.epcompany.drivesync&hl=ja&referrer=utm_source%3Dsite%26utm_medium%3Dblog%26utm_campaign%3Dja-google-photos-storage-saver-vs-original-quality" rel="noopener"><img src="../../../img/badge-ja.png" alt="Google Play で手に入れよう" height="48"></a></aside>
+  <section class="more"><h2>ほかのガイド</h2><ul class="postlist"><li><a href="../onedrive-to-google-photos-transfer-methods/"><span class="pt">OneDriveの写真をGoogle フォトに移行する4つの方法を比較｜パソコン経由・公式アプリ・同期アプリ・DriveSync</span><span class="pd">OneDriveの写真をGoogle フォトへ移行する方法を、必要なもの、一括ダウンロードの上限、元ファイルの消し方で比べました。手順はMicrosoftとGoogleの日本語ヘルプで確認した内容です。</span><time datetime="2026-11-30">2026-11-30</time></a></li><li><a href="../onedrive-storage-full-delete-not-freeing/"><span class="pt">OneDriveの容量がいっぱい。ファイルを削除しても容量が減らない理由と、空ける順番</span><span class="pd">OneDriveでファイルを消したのに容量が減らない。原因はごみ箱、Outlookの添付ファイル、PC側の「空き領域を増やす」の勘違いなどです。Microsoftのヘルプにそって、確認と空け方を順番にまとめました。</span><time datetime="2026-11-27">2026-11-27</time></a></li><li><a href="../pixel-google-photos-unlimited-models/"><span class="pt">PixelのGoogle フォト無制限、対象機種はどれ？Pixel 5以前の画質条件と、いつまで使えるか</span><span class="pd">PixelのGoogle フォト無料・無制限バックアップは、対象機種がPixel 5以前です。Pixel 3a〜5は「保存容量の節約画質」での無制限で、元の画質のまま無料なのは第1世代だけ。Pixel 5aは対象か、いつまで使えるかを、Googleの日本語ヘルプ（2026年12月1日確認）にそって整理しました。</span><time datetime="2026-11-26">2026-11-26</time></a></li></ul></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p class="links"><a href="../../../ja/">DriveSync</a> · <a href="https://jkinject.github.io/drivesync-privacy/">プライバシーポリシー</a> · <a href="mailto:support@lalatap.kr">お問い合わせ</a></p>
+</footer>
+</body>
+</html>
