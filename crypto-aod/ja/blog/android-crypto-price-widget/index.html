@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Androidで仮想通貨（ビットコイン）の価格をウィジェットに表示する方法｜ホーム画面への置き方と選び方 | Crypto AOD</title>
+<meta name="description" content="Androidのホーム画面にビットコインなど仮想通貨の価格ウィジェットを置く手順と、アプリを選ぶときに見るポイント（取引所・円建て・更新間隔）をまとめました。機種を問わず使える内容です。">
+<link rel="canonical" href="https://jkinject.github.io/crypto-aod/ja/blog/android-crypto-price-widget/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Androidで仮想通貨（ビットコイン）の価格をウィジェットに表示する方法｜ホーム画面への置き方と選び方", "description": "Androidのホーム画面にビットコインなど仮想通貨の価格ウィジェットを置く手順と、アプリを選ぶときに見るポイント（取引所・円建て・更新間隔）をまとめました。機種を問わず使える内容です。", "datePublished": "2026-12-05", "inLanguage": "ja", "mainEntityOfPage": "https://jkinject.github.io/crypto-aod/ja/blog/android-crypto-price-widget/", "image": "https://jkinject.github.io/crypto-aod/img/og-ja.png", "author": {"@type": "Organization", "name": "Crypto AOD", "url": "https://jkinject.github.io/crypto-aod/ja/"}, "publisher": {"@type": "Organization", "name": "Crypto AOD", "logo": {"@type": "ImageObject", "url": "https://jkinject.github.io/crypto-aod/img/icon-512.png"}}}</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto AOD">
+<meta property="og:title" content="Androidで仮想通貨（ビットコイン）の価格をウィジェットに表示する方法｜ホーム画面への置き方と選び方 | Crypto AOD">
+<meta property="og:description" content="Androidのホーム画面にビットコインなど仮想通貨の価格ウィジェットを置く手順と、アプリを選ぶときに見るポイント（取引所・円建て・更新間隔）をまとめました。機種を問わず使える内容です。">
+<meta property="og:url" content="https://jkinject.github.io/crypto-aod/ja/blog/android-crypto-price-widget/">
+<meta property="og:image" content="https://jkinject.github.io/crypto-aod/img/og-ja.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F2A24">
+<link rel="icon" href="../../../img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../img/icon-180.png">
+<link rel="stylesheet" href="../../../style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="../../../ja/"><img src="../../../img/icon-64.png" width="32" height="32" alt="">Crypto AOD</a>
+    <div class="nav"><a class="navlink" href="../../../ja/blog/">ガイド</a></div>
+  </div>
+</header>
+<main>
+<article class="wrap post">
+  <p class="crumb"><a href="../">ガイド</a></p>
+  <h1>Androidで仮想通貨（ビットコイン）の価格をウィジェットに表示する方法｜ホーム画面への置き方と選び方</h1>
+  <p class="byline">Crypto AOD 開発者 · <time datetime="2026-12-05">2026-12-05</time></p>
+  <p>この記事は、価格ウィジェットアプリ「Crypto AOD」の開発者が書いています。自分のアプリも後半で紹介しますが、前半はAndroidのホーム画面に仮想通貨の価格ウィジェットを置く手順と、アプリを選ぶときに何を見ればよいかの話です。どのアプリを使う場合でも参考になるように書きました。</p>
+<h2>結論：ホーム画面ウィジェットなら、Androidの機種を問わず置ける</h2>
+<p>ビットコインやイーサリアムの価格をスマホでちらっと見たいだけなら、毎回アプリを開くよりホーム画面のウィジェットが手軽です。ウィジェットはAndroidの標準機能なので、Galaxyでも Pixel でも AQUOS や Xperia でも、価格を表示できるアプリさえ入れれば置けます。</p>
+<ul><li>置き方は「ホーム画面の空いている場所を長押し →『ウィジェット』→ アプリを選ぶ」が基本（機種により異なる場合があります）</li><li>アプリを選ぶときは「どの取引所の価格か」「円建てか」「どのくらいの間隔で更新されるか」を見る</li><li>画面を消したまま（ロック画面やAODで）見たいなら、ホーム画面ウィジェットではなくGalaxyのロック画面ウィジェットの話になります。こちらは<a href="../galaxy-lock-screen-aod-crypto-price/">Galaxyのロック画面・AODに仮想通貨の価格を表示する方法</a>にまとめています</li></ul>
+<h2>方法は大きく3つ</h2>
+<div class="tablewrap"><table><thead><tr><th>方法</th><th>ホーム画面で価格が見えるか</th><th>向いている人</th></tr></thead><tbody><tr><td>取引所や資産管理アプリに付いているウィジェット</td><td>アプリによる</td><td>すでに使っているアプリがあり、そのアプリの価格で十分な人</td></tr><tr><td>価格表示が主目的のウィジェットアプリ</td><td>見える</td><td>取引所の口座とは関係なく、価格だけを並べたい人</td></tr><tr><td>ブラウザで価格ページを「ホーム画面に追加」</td><td>見えない（タップしてページを開く）</td><td>アプリを増やしたくない人</td></tr></tbody></table></div>
+<p>いちばん手間がないのは、ふだん使っているアプリにウィジェットがあるかを確かめることです。Google Playのアプリ紹介文やスクリーンショットに「ウィジェット」とあれば、ホーム画面に置ける可能性が高いです。ただし、ホーム画面のウィジェットがあるかどうか、何を表示できるかはアプリごとに違うので、ここでは特定のアプリについて断定はしません。</p>
+<p>3つ目のブラウザの方法は、正確にはウィジェットではなくショートカットです。タップすれば価格ページがすぐ開きますが、ホーム画面に数字は出ません。メニューの名前はブラウザによって違います。</p>
+<h2>ホーム画面にウィジェットを置く手順</h2>
+<h3>Galaxyの場合</h3>
+<p>Samsung公式サポートの手順です。</p>
+<ol><li>ホーム画面の何もないところを長押しする</li><li>「ウィジェット」をタップする</li><li>追加したいアプリをタップする</li><li>設置したいウィジェットの形式を選ぶ</li><li>「追加」をタップする</li></ol>
+<p>ウィジェットを長押しして「削除」をタップすると外せます。外してもアプリやデータは消えません。</p>
+<aside class="callout">ウィジェットが追加・移動できないときは、ホーム画面のレイアウトがロックされているかもしれません。「設定」→「ホーム画面」でレイアウトのロックをオフにします。</aside>
+<p>参考：<a href="https://www.samsung.com/jp/support/mobile-devices/how-to-add-widgets-on-your-galaxy-phones-home-screen/" rel="noopener">ホーム画面にウィジェットを追加する方法（Samsung公式サポート）</a></p>
+<h3>Pixelの場合</h3>
+<p>Googleのヘルプでは、次の流れで案内されています。</p>
+<ol><li>ホーム画面で空いているスペースを長押しする</li><li>ウィジェットのアイコンをタップする</li><li>ウィジェットを使いたいアプリを探してタップする</li><li>ウィジェットを長押しして、置きたい場所までスライドし、指を離す</li></ol>
+<p>置いたウィジェットを長押しして指を離すと、枠に点が出ます。その点をドラッグすると大きさを変えられます（サイズ変更に対応したウィジェットの場合）。なお、ヘルプには「この手順の一部は、Android 14 以上でのみ動作します」と書かれています。</p>
+<p>参考：<a href="https://support.google.com/pixelphone/answer/2781850?hl=ja" rel="noopener">アプリ、ショートカット、ウィジェットをホーム画面に追加する（Pixel 携帯電話 ヘルプ）</a></p>
+<h3>そのほかのAndroidスマホ</h3>
+<p>AQUOS、Xperia、arrowsなどでも、ホーム画面の空いている場所を長押ししてウィジェットの一覧を開く、という入り口はほぼ共通です。一覧の名前やボタンの位置は機種やホームアプリによって違うので、見つからないときは端末の取扱説明書で「ウィジェット」を探してください。</p>
+<h2>アプリを選ぶときに見る5つのポイント</h2>
+<h3>1. どの取引所の価格か</h3>
+<p>仮想通貨の価格は、取引所ごとに少しずつ違います。同じビットコインでも、表示される数字はアプリが価格をどこから取っているかで変わります。ふだん使っている取引所があるなら、その取引所の価格を出せるかどうかを先に確認すると、あとで「数字が合わない」と迷わずに済みます。</p>
+<h3>2. 円建てか、USDT建てか</h3>
+<p>「BTC/JPY」は円建て、「BTC/USDT」はUSDT（米ドル連動のステーブルコイン）建ての価格です。海外の取引所は円の通貨ペアを扱っていないことも多く、アプリによってはドル系の価格しか出せません。円で見たいなら、円の通貨ペアを選べるかどうかを確かめてください。</p>
+<h3>3. 更新間隔と、画面を消しているあいだの動き</h3>
+<p>ウィジェットは自分では動かず、裏でアプリが新しい価格を取りに行って描き直しています。Androidのウィジェットに用意されている標準の定期更新は、30分より短い間隔には設定できません（Android Developersの解説）。それより短い間隔で更新できるアプリは、アプリ側で別の仕組みを使っています。</p>
+<p>参考：<a href="https://developer.android.com/develop/ui/views/appwidgets/advanced?hl=ja" rel="noopener">ウィジェットの更新頻度についての開発者向け解説（Android Developers）</a></p>
+<p>見ておきたいのは次の3点です。</p>
+<ul><li>更新間隔を選べるか（数分おきか、30分おきか）</li><li>ウィジェットをタップしてその場で更新できるか</li><li>最後に更新した時刻が表示されるか（止まっているのに気づけます）</li></ul>
+<p>画面を消して置いておくと、Androidは電池を守るためにアプリの動きを抑えます。短い間隔を選んでいても、端末の状態によっては更新が遅れることがあります。</p>
+<h3>4. 何銘柄を、どの大きさで出せるか</h3>
+<p>1つのウィジェットに1銘柄だけのタイプと、複数の銘柄を一覧で並べるタイプがあります。ホーム画面に1枠だけ空けて何銘柄も見たいなら一覧タイプ、ビットコインだけを大きく見たいなら1銘柄タイプが向いています。</p>
+<h3>5. アカウント・広告・権限</h3>
+<p>価格を見るだけなら、取引所のアカウントやAPIキーは本来いりません。ログインが必要か、広告が出るか、どんな権限を求めるかは、Google Playの紹介文と「データセーフティ」の欄で確認できます。</p>
+<h2>価格が止まって見えるときは</h2>
+<p>ウィジェットの数字が朝から変わっていない、というときは、更新時刻が出るウィジェットならまずその時刻を見てください。時刻が進んでいなければ、アプリが裏で動けていない可能性が高いです。</p>
+<ul><li>省電力モード（バッテリーセーバー）がオンになっていないか</li><li>アプリのバッテリー設定で、バックグラウンドでの動きが制限されていないか（アプリ情報の「バッテリー」などから確認できます。名前はメーカーによって異なります）</li><li>モバイルデータの節約機能で、裏での通信が止められていないか</li><li>一度ウィジェットを外して置き直すと直ることもあります</li></ul>
+<p>Galaxyでの具体的なメニュー名と確認の順番は、<a href="../galaxy-widget-not-updating/">Galaxyのウィジェットが更新されないときの確認手順</a>に書いています。</p>
+<h2>Crypto AODで表示する場合</h2>
+<p>ここからは自分のアプリの例です。</p>
+<p>Crypto AODは、仮想通貨の価格をウィジェットに表示するだけのアプリです。Android 15以降のスマホならインストールできます。</p>
+<ol><li>アプリで銘柄を追加します。Upbit・Bithumb・Binance・Coinbase・OKX・Bybit・Krakenの7つの取引所から、名前・シンボル・通貨ペアで検索できます。取引所を混ぜて登録できます。</li><li>「決済通貨」で絞り込むと、選べる通貨ペアが分かります。国内の取引所は入っていないので、円建てで見られるのはKrakenのBTC/JPYのように、対応取引所が円の通貨ペアを扱っている銘柄だけです。</li><li>ホーム画面に「Crypto AOD · ホーム画面」のウィジェットを置きます。上の手順で置けるほか、対応しているホーム画面ならアプリ内のボタンから確認画面の「追加」をタップして置けます。</li><li>更新間隔を1分・5分・15分から選びます。1分・5分は「バッテリー最適化の除外」と「アラームとリマインダー」の許可が必要です（15分なら不要）。</li></ol>
+<figure><img src="../../../img/ja/02-widgets.webp" width="360" height="640" loading="lazy" alt="ホーム画面に置いた価格ウィジェット"><figcaption>ホーム画面に置いた価格ウィジェット</figcaption></figure>
+<p>ホーム画面のウィジェットには、ティッカー・現在価格・前日比・最終更新時刻を最大5銘柄まで並べられます。ウィジェットをタップすると「更新中…」と出て、その場で価格を取り直します。通信できないときや更新に失敗したときは、前回の価格と時刻をそのまま表示します。見た目はクラシックダーク・ライト・クリアガラス・大きな文字・ミニマルの5つのテーマから選べます。</p>
+<p>無料版は1銘柄、プレミアムは最大5銘柄で、サブスクリプションではなく買い切りです。インストール後7日間は無料で試せます。アカウント登録やログインはなく、広告も入っていません。</p>
+<p>GalaxyならOne UI 7以降で、ロック画面・AODにも同じ価格を出せます（ほかのAndroidスマホはホーム画面ウィジェットのみです）。</p>
+<h2>まとめ</h2>
+<ul><li>仮想通貨の価格を手軽に見るなら、ホーム画面ウィジェットがAndroidの機種を問わず使える</li><li>置き方は「空いている場所を長押し →『ウィジェット』→ アプリを選ぶ」が基本</li><li>アプリ選びは「取引所」「円建てかどうか」「更新間隔と更新時刻の表示」「銘柄数」「アカウント・広告」の5つを見る</li><li>標準の定期更新は30分より短くできないので、短い間隔で見たいなら更新間隔を選べるアプリを</li><li>数字が止まったら、更新時刻を見てから省電力とバッテリー設定を確認する</li></ul>
+<p>アプリの詳しい紹介は<a href="../../../ja/">Crypto AODの紹介ページ</a>に、ダウンロードは<a href="https://play.google.com/store/apps/details?id=com.tim.aodticker&hl=ja&referrer=utm_source%3Dsite%26utm_medium%3Dblog%26utm_campaign%3Dja-android-crypto-price-widget" rel="noopener">Google Play</a>にあります。</p>
+<aside class="callout">表示される価格は、各取引所の公開APIにもとづく参考情報です。Crypto AODには売買・注文・送金の機能はありません。Samsung、Galaxy、One UI、Google、各取引所とは提携関係のない独立したアプリです。</aside>
+  <aside class="getapp"><img src="../../../img/icon-180.png" width="56" height="56" alt=""><div><strong>Crypto AOD: ロック画面で仮想通貨価格</strong><p>画面オフでも見える仮想通貨の価格。ロック画面・AOD・ホーム画面ウィジェット。</p></div><a class="badge" href="https://play.google.com/store/apps/details?id=com.tim.aodticker&hl=ja&referrer=utm_source%3Dsite%26utm_medium%3Dblog%26utm_campaign%3Dja-android-crypto-price-widget" rel="noopener"><img src="../../../img/badge-ja.png" alt="Google Play で手に入れよう" height="48"></a></aside>
+  <section class="more"><h2>ほかのガイド</h2><ul class="postlist"><li><a href="../galaxy-widget-not-updating/"><span class="pt">Galaxyのウィジェットが更新されないときの確認手順｜スリープ中のアプリ・省電力モード・バッテリー設定</span><span class="pd">Galaxyのホーム画面やロック画面のウィジェットが古い表示のまま止まるときに、確認する順番をまとめました。省電力モード、スリープ中のアプリ、アプリ側の更新間隔まで。</span><time datetime="2026-12-02">2026-12-02</time></a></li><li><a href="../galaxy-lock-screen-widget-add/"><span class="pt">Galaxyのロック画面にウィジェットを追加する方法（One UI 7・8）｜4マスの制限、並べ替え、削除まで</span><span class="pd">Galaxyのロック画面にウィジェットを追加する手順をSamsung公式の操作で解説。最大4マスの組み合わせ方、並べ替え・削除、一覧に出てこないときの確認点もまとめました。</span><time datetime="2026-11-29">2026-11-29</time></a></li><li><a href="../galaxy-lock-screen-aod-crypto-price/"><span class="pt">Galaxyのロック画面・AODにビットコインなど仮想通貨の価格を表示する方法（One UI 7以降）</span><span class="pd">画面を点けずにビットコインの価格を見たいGalaxyユーザー向け。ロック画面ウィジェットとAODで仮想通貨の価格を出す手順、方法ごとの違い、Galaxy以外のAndroidの場合をまとめました。</span><time datetime="2026-11-27">2026-11-27</time></a></li></ul></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p>価格は各取引所の公開APIにもとづく参考情報です。このサイトの内容は投資助言ではありません。</p>
+  <p class="links"><a href="../../../ja/">Crypto AOD</a> · <a href="https://jkinject.github.io/aod-ticker-privacy/">プライバシーポリシー</a> · <a href="mailto:support@lalatap.kr">お問い合わせ</a></p>
+</footer>
+</body>
+</html>
