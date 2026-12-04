@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samsung Lock Screen Widget Not Updating? Battery Optimization and Sleeping Apps | Crypto AOD</title>
+<meta name="description" content="Why Galaxy lock screen and home screen widgets stop refreshing, and how to fix it with Samsung&#x27;s sleeping apps lists, app battery settings and Power saving.">
+<link rel="canonical" href="https://jkinject.github.io/crypto-aod/blog/samsung-widget-not-updating-sleeping-apps/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Samsung Lock Screen Widget Not Updating? Battery Optimization and Sleeping Apps", "description": "Why Galaxy lock screen and home screen widgets stop refreshing, and how to fix it with Samsung's sleeping apps lists, app battery settings and Power saving.", "datePublished": "2026-12-04", "inLanguage": "en", "mainEntityOfPage": "https://jkinject.github.io/crypto-aod/blog/samsung-widget-not-updating-sleeping-apps/", "image": "https://jkinject.github.io/crypto-aod/img/og-en.png", "author": {"@type": "Organization", "name": "Crypto AOD", "url": "https://jkinject.github.io/crypto-aod/"}, "publisher": {"@type": "Organization", "name": "Crypto AOD", "logo": {"@type": "ImageObject", "url": "https://jkinject.github.io/crypto-aod/img/icon-512.png"}}}</script>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto AOD">
+<meta property="og:title" content="Samsung Lock Screen Widget Not Updating? Battery Optimization and Sleeping Apps | Crypto AOD">
+<meta property="og:description" content="Why Galaxy lock screen and home screen widgets stop refreshing, and how to fix it with Samsung&#x27;s sleeping apps lists, app battery settings and Power saving.">
+<meta property="og:url" content="https://jkinject.github.io/crypto-aod/blog/samsung-widget-not-updating-sleeping-apps/">
+<meta property="og:image" content="https://jkinject.github.io/crypto-aod/img/og-en.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F2A24">
+<link rel="icon" href="../../img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../img/icon-180.png">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="../../"><img src="../../img/icon-64.png" width="32" height="32" alt="">Crypto AOD</a>
+    <div class="nav"><a class="navlink" href="../../blog/">Guides</a></div>
+  </div>
+</header>
+<main>
+<article class="wrap post">
+  <p class="crumb"><a href="../">Guides</a></p>
+  <h1>Samsung Lock Screen Widget Not Updating? Battery Optimization and Sleeping Apps</h1>
+  <p class="byline">By the developer of Crypto AOD · <time datetime="2026-12-04">2026-12-04</time></p>
+  <p>A widget that stopped updating looks fine at first glance. The number is still there, it just hasn't changed since this morning. On a Samsung Galaxy the cause is usually not the widget itself but the battery features that decide which apps may run in the background. Below are those settings in the order I'd check them, with menu names from Samsung's support pages. It applies to any widget, from weather to a price ticker. Names can differ a little between One UI versions, models and regions.</p>
+<h2>Quick answer</h2>
+<ol><li>Open <strong>Settings &gt; Battery &gt; Background usage limits</strong> and make sure the app isn't under <strong>Sleeping apps</strong> or <strong>Deep sleeping apps</strong>. Add it to <strong>Never sleeping apps</strong>.</li><li>Open <strong>Settings &gt; Apps</strong>, pick the app, tap <strong>Battery</strong> and choose <strong>Unrestricted</strong>.</li><li>Turn off <strong>Power saving</strong> and check that the app is allowed to use data in Data saver.</li><li>Remove the widget, add it again, and restart the phone.</li></ol>
+<h2>First, find out what kind of "stuck" it is</h2>
+<p>A widget can't fetch anything itself. The app behind it wakes up in the background, gets new data and redraws it. So: is the app being stopped, or does it run and fail?</p>
+<div class="tablewrap"><table><thead><tr><th>What you see</th><th>Most likely cause</th></tr></thead><tbody><tr><td>The widget updates when you open the app, then freezes again</td><td>The app isn't allowed to run in the background (sleeping apps, battery setting, Power saving)</td></tr><tr><td>Tapping the widget refreshes it, but the timer doesn't</td><td>Same as above: the app works, its scheduled updates are being held back</td></tr><tr><td>Updates arrive, just later than the interval you set</td><td>Normal battery behavior while the phone is idle, or a fast interval without the permissions it needs</td></tr><tr><td>Nothing updates, even with the app open</td><td>Connection, the app itself, or the data source. Check the app before touching battery settings</td></tr><tr><td>The widget is blank or gone after a One UI update</td><td>The widget needs to be removed and added again</td></tr></tbody></table></div>
+<p>If the widget shows a "last updated" time, use it to tell an old number from one that simply hasn't changed.</p>
+<h2>Why widgets stop: how Samsung puts apps to sleep</h2>
+<p>Samsung's developer documentation describes two automatic levels (<a href="https://developer.samsung.com/mobile/app-management.html" rel="noopener">Samsung Developers: application management</a>):</p>
+<ul><li><strong>Sleeping</strong>: an app that hasn't been used for about 3 days and is using battery in the background can be put to sleep. Its scheduled jobs and alarms are restricted.</li><li><strong>Deep sleeping</strong>: an app that hasn't been opened for a long time (currently 16 days, which Samsung says may change) only runs while you have it open.</li></ul>
+<p>Widget users fall right into this. You add a widget so you don't have to open the app, and a few days later the phone decides the app is unused.</p>
+<h2>Fix 1: Take the app off the sleeping lists</h2>
+<p>According to Samsung's support page (<a href="https://www.samsung.com/ca/support/mobile-devices/galaxy-phone-sleeping-apps/" rel="noopener">Samsung Canada: sleeping apps</a>):</p>
+<ul><li>On newer models: <strong>Settings &gt; Battery &gt; Background usage limits</strong></li><li>On older models: <strong>Settings &gt; Battery and device care &gt; Battery &gt; Background usage limits</strong></li></ul>
+<p>You'll find four things there:</p>
+<ul><li><strong>Put unused apps to sleep</strong>: the switch for the automatic behavior described above.</li><li><strong>Sleeping apps</strong>: apps that are currently sleeping. Samsung describes them as apps that "may run in the background if you start to use them again".</li><li><strong>Deep sleeping apps</strong>: apps that "will never run in the background. They will only work when you open them."</li><li><strong>Never sleeping apps</strong>: apps that are never put to sleep. Tap the <strong>+</strong> sign, select the app and tap <strong>Add</strong>.</li></ul>
+<p>If the widget's app is in either sleeping list, remove it (<strong>More options</strong> &gt; <strong>Edit apps</strong> or <strong>Remove apps</strong>, depending on the version), then add it to <strong>Never sleeping apps</strong> so it doesn't drift back. Turning off <strong>Put unused apps to sleep</strong> also works, but it affects every app.</p>
+<h2>Fix 2: Set the app's battery use to Unrestricted</h2>
+<p>Each app also has its own battery setting. Samsung's troubleshooting guide puts it at <strong>Settings &gt; Apps &gt;</strong> the app <strong>&gt; Battery</strong> (<a href="https://www.samsung.com/us/support/troubleshoot/TSG10001337/" rel="noopener">Samsung US: apps stopping in the background</a>):</p>
+<ul><li><strong>Unrestricted</strong>: "permitted to run in the background without any restrictions". This may use more battery.</li><li><strong>Optimized</strong>: the phone learns how you use the app and may put it to sleep based on that.</li><li><strong>Restricted</strong>: the tightest option. Samsung notes it won't even let an app play music in the background.</li></ul>
+<p>For a widget whose app you never open, Optimized tends to cause trouble because the app looks unused. Try Unrestricted.</p>
+<p>Some apps ask for a "battery optimization exemption" when you turn on frequent updates. On recent Android versions that request usually changes this same setting, so accepting it does the same job.</p>
+<h2>Fix 3: Check Power saving and Data saver</h2>
+<p><strong>Power saving</strong> limits what apps can do in the background. Samsung's guide suggests turning it off when apps keep stopping: <strong>Settings &gt; Battery</strong>, then turn off <strong>Power saving</strong>. While it's on, Always On Display isn't available either (<a href="https://www.samsung.com/us/support/answer/ANS10001976/" rel="noopener">Samsung US: Always On Display</a>), so if your AOD widgets vanished at the same moment, this is likely why.</p>
+<p><strong>Data saver</strong> can also block background data; the same guide notes you can pick apps that keep using data while it's on. Check it if the widget only goes stale away from Wi-Fi.</p>
+<h2>Fix 4: Fast refresh needs exact alarms too</h2>
+<p>Android doesn't run background work exactly on the minute while the phone sits idle. It groups tasks together to save battery, so an app that updates every 15 minutes can arrive a little late, and that's expected.</p>
+<p>Apps that refresh more often usually use exact alarms. On recent Android versions that is a separate permission, shown as <strong>Alarms &amp; reminders</strong> in the system settings (<a href="https://developer.android.com/develop/background-work/services/alarms/schedule" rel="noopener">Android Developers: schedule alarms</a>). On a Galaxy you'll usually find it in the app's info page or under special app access (the exact path may vary by device). If you chose a short interval but turned this permission down, the app can't keep that schedule.</p>
+<h2>Fix 5: Remove and re-add the widget, then restart</h2>
+<p>Samsung's own widget troubleshooting page recommends restarting the phone, checking for software and app updates, and removing and re-adding the widget (<a href="https://www.samsung.com/us/support/troubleshoot/TSG10003988/" rel="noopener">Samsung US: widgets disappear or do not work</a>). It also says to open the app and check that it works. If the app works and is up to date but the widget doesn't, the next step is the app's developer. This matters most after a big One UI update.</p>
+<h2>Lock screen and Always On Display widgets</h2>
+<p>Lock screen widgets on One UI 7 and later follow the same rules. The Always On Display mirrors your lock screen widgets, so a stale lock screen widget means a stale AOD widget too. Fix the app's battery settings, not the AOD settings.</p>
+<p>To remove and re-add one, touch and hold the lock screen and tap <strong>Widgets</strong>. The full steps are in my guide on <a href="../add-widgets-samsung-lock-screen-one-ui-7-8/">adding widgets to the Samsung lock screen on One UI 7 and 8</a>.</p>
+<h2>How this works in Crypto AOD</h2>
+<p>I'm the developer of Crypto AOD, which shows coin prices on the Galaxy lock screen, Always On Display and home screen, so this is the problem I spend the most time on. How the app handles it:</p>
+<ul><li>You pick a refresh interval of <strong>1, 5 or 15 minutes</strong>. 15 minutes needs no extra permissions. 1 and 5 minutes need the battery optimization exemption and exact alarms, and the app asks for both.</li><li>The <strong>Settings tab</strong> has a "Background refresh" check that shows whether the battery exemption and exact alarms are in place. Samsung's sleeping apps state can't always be read by an app, so there's a button that opens the <strong>Never sleeping apps</strong> list for you.</li><li><strong>Tap any widget to refresh it right away.</strong> If a tap works but the timer doesn't, it points to the background limits above.</li><li>When a refresh fails, the widget keeps the last price instead of going blank. An optional <strong>Price time</strong> setting shows when the price was fetched (like @14:05), either always or only when it's outdated.</li></ul>
+<p>Prices come from each exchange's public API and are for reference only. If you're setting this up for a coin price, the full walkthrough is in <a href="../samsung-lock-screen-crypto-prices/">how to show crypto prices on your Samsung lock screen and Always On Display</a>, and <a href="../bitcoin-price-widget-android/">the Bitcoin price widget guide</a> covers home screen widgets on any Android phone.</p>
+<p>Crypto AOD is an independent app and isn't affiliated with or endorsed by Samsung.</p>
+<h2>Recap</h2>
+<ol><li>Check the last updated time, and whether opening the app or tapping the widget brings it back.</li><li>Take the app off the sleeping lists, add it to <strong>Never sleeping apps</strong> and set its battery to <strong>Unrestricted</strong>.</li><li>Turn off <strong>Power saving</strong>, allow exact alarms for fast intervals, then re-add the widget and restart.</li></ol>
+<p>Still stuck? Write to <a href="mailto:support@lalatap.kr">support@lalatap.kr</a> with your model and One UI version, or see the <a href="../../">app overview</a>.</p>
+  <aside class="getapp"><img src="../../img/icon-180.png" width="56" height="56" alt=""><div><strong>Crypto AOD: Lock Screen Prices</strong><p>Coin prices you see even with the screen off: lock screen, AOD and home widgets.</p></div><a class="badge" href="https://play.google.com/store/apps/details?id=com.tim.aodticker&hl=en&referrer=utm_source%3Dsite%26utm_medium%3Dblog%26utm_campaign%3Den-samsung-widget-not-updating-sleeping-apps" rel="noopener"><img src="../../img/badge-en.png" alt="Get it on Google Play" height="48"></a></aside>
+  <section class="more"><h2>More guides</h2><ul class="postlist"><li><a href="../bitcoin-price-widget-android/"><span class="pt">Bitcoin Price Widget for Android: Home Screen on Any Phone, Lock Screen on a Galaxy</span><span class="pd">How to put a Bitcoin price widget on an Android home screen, what to check before you pick a widget app, and what a Galaxy lock screen adds.</span><time datetime="2026-12-02">2026-12-02</time></a></li><li><a href="../add-widgets-samsung-lock-screen-one-ui-7-8/"><span class="pt">How to Add Widgets to the Samsung Lock Screen on One UI 7 and 8 (and Why Only Small Sizes Fit)</span><span class="pd">Add, move and remove Galaxy lock screen widgets on One UI 7 and 8, why only 1×1 and 2×1 sizes exist, and why some apps never show up in the list.</span><time datetime="2026-11-29">2026-11-29</time></a></li><li><a href="../samsung-lock-screen-crypto-prices/"><span class="pt">How to Show Crypto Prices on Your Samsung Lock Screen and Always On Display</span><span class="pd">Put a Bitcoin or other coin price on a Galaxy lock screen and AOD with One UI 7 or later: what works, the steps, and the limits to expect.</span><time datetime="2026-11-27">2026-11-27</time></a></li></ul></section>
+</article>
+</main>
+<footer class="wrap foot">
+  <p>Prices come from each exchange&#x27;s public API and are for information only. Nothing on this site is investment advice.</p>
+  <p class="links"><a href="../../">Crypto AOD</a> · <a href="https://jkinject.github.io/aod-ticker-privacy/">Privacy policy</a> · <a href="mailto:support@lalatap.kr">Contact</a></p>
+</footer>
+</body>
+</html>
